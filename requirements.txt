@@ -1,0 +1,10 @@
+flask
+flask-cors
+pandas
+numpy
+matplotlib
+scikit-learn
+apscheduler
+twilio
+beautifulsoup4
+requests
